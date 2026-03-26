@@ -1,0 +1,122 @@
+/* editorialAnalytics v2.0.5 - Collapsible Ribbon UI (OJS light theme) */
+
+#ea-submissions-panel { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+
+.ea-ribbon {
+  display: flex; align-items: center; gap: 12px;
+  background: #fff;
+  border-radius: 0; padding: 10px 20px; cursor: pointer;
+  user-select: none; transition: box-shadow .25s;
+  min-height: 52px; position: relative; z-index: 1;
+  border-bottom: 2px solid #006798;
+  box-shadow: 0 1px 3px rgba(0,0,0,.08);
+}
+.ea-ribbon:hover { box-shadow: 0 2px 12px rgba(0,0,0,.12); }
+.ea-ribbon-icon { width: 22px; height: 22px; flex-shrink: 0; }
+.ea-ribbon-title { color: #002c40; font-weight: 700; font-size: .95rem; white-space: nowrap; }
+.ea-ribbon-kpis { display: flex; gap: 18px; flex-wrap: wrap; margin-left: auto; }
+.ea-chip { display: flex; flex-direction: column; align-items: center; line-height: 1.2; }
+.ea-chip-val { color: #006798; font-weight: 700; font-size: .92rem; }
+.ea-chip-lbl { color: #777; font-size: .65rem; text-transform: uppercase; letter-spacing: .04em; }
+.ea-ribbon-toggle {
+  width: 28px; height: 28px; border-radius: 50%;
+  background: rgba(0,103,152,.08); display: flex; align-items: center;
+  justify-content: center; color: #006798; transition: transform .3s, background .2s;
+  flex-shrink: 0;
+}
+.ea-ribbon-toggle.ea-open { transform: rotate(180deg); background: rgba(0,103,152,.15); color: #004465; }
+
+.ea-drawer {
+  max-height: 0; overflow: hidden;
+  transition: max-height .45s cubic-bezier(.4,0,.2,1);
+  background: #f5f7f9; border-radius: 0;
+  margin-top: 0; padding-top: 0;
+}
+.ea-drawer-open { max-height: 2800px; }
+.ea-drawer-inner { padding: 20px 24px 24px; }
+
+.ea-progress { display: none; padding: 8px 20px; background: #e8ecef; border-radius: 8px; margin: 8px 0; }
+.ea-bar-wrap { height: 6px; background: #ddd; border-radius: 3px; overflow: hidden; }
+.ea-bar { height: 100%; background: linear-gradient(90deg, #006798, #0088c6); border-radius: 3px; transition: width .4s; width: 0; }
+.ea-bar-label { display: block; color: #777; font-size: .72rem; margin-top: 4px; }
+
+.ea-action-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+.ea-sync-status { color: #777; font-size: .78rem; margin-right: auto; }
+.ea-btn {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 6px 16px; border-radius: 6px; font-size: .78rem; font-weight: 600;
+  border: 1px solid #ccc; background: #fff;
+  color: #333; cursor: pointer; transition: background .2s, color .2s;
+  text-decoration: none;
+}
+.ea-btn:hover { background: #f0f0f0; color: #222; }
+.ea-btn-primary { background: #006798; color: #fff; border-color: #006798; }
+.ea-btn-primary:hover { background: #005580; }
+.ea-btn:disabled { opacity: .4; pointer-events: none; }
+
+.ea-chart-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 18px; }
+.ea-chart-card {
+  background: #fff; border-radius: 10px; padding: 16px 18px;
+  border: 1px solid #ddd;
+}
+.ea-chart-title { display: flex; align-items: center; gap: 8px; color: #333; font-size: .82rem; font-weight: 600; margin-bottom: 12px; }
+.ea-chart-title svg { width: 16px; height: 16px; flex-shrink: 0; opacity: .7; }
+.ea-chart-area { min-height: 280px; }
+.ea-chart-area.ea-map { min-height: 320px; border-radius: 8px; overflow: hidden; }
+
+.ea-no-data { text-align: center; color: #999; font-size: .82rem; padding: 40px 0; display: none; }
+
+.ea-bubble-cloud { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; padding: 16px 0; }
+.ea-bubble {
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%; text-align: center; padding: 4px;
+  word-break: break-word; line-height: 1.15; cursor: default;
+  position: relative; transition: transform .2s;
+}
+.ea-bubble:hover { transform: scale(1.12); z-index: 5; }
+.ea-bubble-tip {
+  display: none; position: absolute; bottom: 105%; left: 50%;
+  transform: translateX(-50%); background: #002c40; color: #e2e8f0;
+  padding: 6px 10px; border-radius: 6px; font-size: .72rem;
+  white-space: nowrap; box-shadow: 0 4px 12px rgba(0,0,0,.4);
+  pointer-events: none; z-index: 20;
+}
+.ea-bubble:hover .ea-bubble-tip { display: block; }
+
+.ea-inst-wrap { display: flex; gap: 16px; align-items: flex-start; }
+.ea-inst-chart { flex: 1; min-width: 0; }
+.ea-inst-legend { flex: 0 0 180px; max-height: 280px; overflow-y: auto; padding-right: 4px; }
+.ea-inst-legend-item { display: flex; align-items: center; gap: 6px; padding: 3px 0; font-size: .75rem; color: #333; }
+.ea-inst-legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.ea-inst-legend-name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ea-inst-legend-count { color: #006798; font-weight: 600; font-size: .72rem; }
+
+.ea-leaders { display: flex; flex-direction: column; gap: 6px; }
+.ea-leader-row {
+  display: flex; align-items: center; gap: 10px; padding: 7px 10px;
+  background: rgba(0,103,152,.03); border-radius: 8px; transition: background .2s;
+}
+.ea-leader-row:hover { background: rgba(0,103,152,.07); }
+.ea-leader-rank {
+  width: 28px; height: 28px; border-radius: 50%; display: flex;
+  align-items: center; justify-content: center; font-weight: 800;
+  font-size: .75rem; flex-shrink: 0;
+}
+.ea-gold { background: linear-gradient(135deg, #fbbf24, #d97706); color: #1e293b; }
+.ea-silver { background: linear-gradient(135deg, #cbd5e1, #94a3b8); color: #1e293b; }
+.ea-bronze { background: linear-gradient(135deg, #d97706, #92400e); color: #fef3c7; }
+.ea-other { background: #ddd; color: #555; }
+.ea-leader-info { flex: 1; min-width: 0; }
+.ea-leader-name { color: #222; font-weight: 600; font-size: .8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ea-leader-email { color: #999; font-size: .68rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ea-leader-bar-wrap { flex: 0 0 120px; height: 6px; background: #ddd; border-radius: 3px; overflow: hidden; }
+.ea-leader-bar { height: 100%; border-radius: 3px; transition: width .6s ease; }
+.ea-leader-count { color: #006798; font-weight: 700; font-size: .82rem; min-width: 28px; text-align: right; }
+
+@media (max-width: 640px) {
+  .ea-ribbon-kpis { gap: 10px; }
+  .ea-chip-val { font-size: .78rem; }
+  .ea-chart-grid { grid-template-columns: 1fr; }
+  .ea-inst-wrap { flex-direction: column; }
+  .ea-inst-legend { flex: none; max-height: 160px; }
+}

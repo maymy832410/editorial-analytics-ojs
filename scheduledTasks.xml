@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+  * scheduledTasks.xml
+  *
+  * Editorial Analytics — Scheduled task configuration.
+  *
+  * Runs a full sync daily at 03:00 AM server time.
+  * Can also be triggered manually via server crontab:
+  *   php lib/pkp/tools/runScheduledTasks.php \
+  *       plugins/generic/editorialAnalytics/scheduledTasks.xml
+  -->
+
+<!DOCTYPE scheduledTasks SYSTEM "../../../lib/pkp/dtd/scheduledTasks.dtd">
+
+<scheduledTasks>
+    <task class="APP\plugins\generic\editorialAnalytics\classes\SyncTask">
+        <frequency hour="3" />
+    </task>
+</scheduledTasks>

@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: editorialAnalytics\n"
+"POT-Creation-Date: 2026-03-22\n"
+"PO-Revision-Date: 2026-03-22\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.editorialAnalytics.displayName"
+msgstr "Editorial Analytics"
+
+msgid "plugins.generic.editorialAnalytics.description"
+msgstr "OpenAlex-powered editorial intelligence dashboard. Assess author credibility, geographic diversity, keyword saturation, and institutional coverage for submissions."
+
+msgid "plugins.generic.editorialAnalytics.about"
+msgstr "About"
+
+msgid "plugins.generic.editorialAnalytics.settings"
+msgstr "Settings"
+
+msgid "plugins.generic.editorialAnalytics.settings.openalexEmail"
+msgstr "OpenAlex Polite-Pool Email"
+
+msgid "plugins.generic.editorialAnalytics.settings.openalexEmailDescription"
+msgstr "Your email address for the OpenAlex polite pool (10 req/sec vs 1 req/sec). Leave blank for anonymous access."
+
+msgid "plugins.generic.editorialAnalytics.settings.saved"
+msgstr "Settings saved."
+
+msgid "plugins.generic.editorialAnalytics.dashboard"
+msgstr "Editorial Analytics"
+
+msgid "plugins.generic.editorialAnalytics.dashboard.title"
+msgstr "Editorial Analytics Dashboard"
+
+msgid "plugins.generic.editorialAnalytics.dashboard.sync"
+msgstr "Sync Submissions"
+
+msgid "plugins.generic.editorialAnalytics.dashboard.syncFull"
+msgstr "Full Sync"
+
+msgid "plugins.generic.editorialAnalytics.dashboard.lastSync"
+msgstr "Last sync"
+
+msgid "plugins.generic.editorialAnalytics.dashboard.noData"
+msgstr "No submission data yet. Click \"Sync Submissions\" to import from OJS and enrich with OpenAlex."
+
+msgid "plugins.generic.editorialAnalytics.kpi.submissions"
+msgstr "Submissions"
+
+msgid "plugins.generic.editorialAnalytics.kpi.authors"
+msgstr "Authors"
+
+msgid "plugins.generic.editorialAnalytics.kpi.countries"
+msgstr "Countries"
+
+msgid "plugins.generic.editorialAnalytics.kpi.institutions"
+msgstr "Institutions"
+
+msgid "plugins.generic.editorialAnalytics.kpi.avgHIndex"
+msgstr "Avg h-index"
+
+msgid "plugins.generic.editorialAnalytics.chart.credibility"
+msgstr "Author Credibility (h-index)"
+
+msgid "plugins.generic.editorialAnalytics.chart.geography"
+msgstr "Geographic Distribution"
+
+msgid "plugins.generic.editorialAnalytics.chart.keywords"
+msgstr "Keyword Frequency"
+
+msgid "plugins.generic.editorialAnalytics.chart.institutions"
+msgstr "Institutional Mix"
+
+msgid "plugins.generic.editorialAnalytics.chart.trend"
+msgstr "Submission Trend"
+
+msgid "plugins.generic.editorialAnalytics.chart.articleTypes"
+msgstr "Article Types"
+
+msgid "plugins.generic.editorialAnalytics.chart.recurrence"
+msgstr "Author Recurrence"
+
+msgid "plugins.generic.editorialAnalytics.submissions"
+msgstr "Submission Intelligence"
+
+msgid "plugins.generic.editorialAnalytics.submissions.title"
+msgstr "Submission Intelligence"
+
+msgid "plugins.generic.editorialAnalytics.submissions.search"
+msgstr "Search submissions…"
+
+msgid "plugins.generic.editorialAnalytics.submissions.noResults"
+msgstr "No submissions found."
+
+msgid "plugins.generic.editorialAnalytics.author.matched"
+msgstr "Matched"
+
+msgid "plugins.generic.editorialAnalytics.author.confirmed"
+msgstr "Confirmed"
+
+msgid "plugins.generic.editorialAnalytics.author.pending"
+msgstr "Pending"
+
+msgid "plugins.generic.editorialAnalytics.author.notFound"
+msgstr "Not Found"
+
+msgid "plugins.generic.editorialAnalytics.disambig.title"
+msgstr "Author Disambiguation"
+
+msgid "plugins.generic.editorialAnalytics.disambig.confirm"
+msgstr "Confirm"
+
+msgid "plugins.generic.editorialAnalytics.disambig.reject"
+msgstr "None — mark not found"
+
+msgid "plugins.generic.editorialAnalytics.export"
+msgstr "Export CSV"
+
+msgid "plugins.generic.editorialAnalytics.tab.title"
+msgstr "Editorial Analytics"
+
+msgid "plugins.generic.editorialAnalytics.workflow.tab"
+msgstr "Author Analytics"
+
+msgid "plugins.generic.editorialAnalytics.workflow.enriching"
+msgstr "Analyzing authors via OpenAlex…"
